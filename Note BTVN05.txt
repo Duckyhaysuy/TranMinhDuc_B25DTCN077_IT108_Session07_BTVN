@@ -1,0 +1,2 @@
+Cài đặt phần mềm -> click đúp chuột trái để mở -> ấn next/run để tiếp tục -> finish để hoàn thành.
+Gỡ cài đặt: Windown + I (mở setting) -> Apps -> Installed Apps ->  tìm đến app cần gỡ -> mục 3 chấm chọn unistalled.

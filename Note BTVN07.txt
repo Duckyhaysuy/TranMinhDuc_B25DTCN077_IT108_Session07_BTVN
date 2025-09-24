@@ -1,0 +1,4 @@
+tạo folder thư mục 1 và tạo thêm 3 thư mục con
+Ctrl + C hoặc chuột phải chọn copy để sao chép rồi Ctrl + V hoặc chuột phải chọn paste để dán thư mục đã sao chép
+di chuyển thư mục dùng chuột kéo thả hoặc Ctrl + X để cắt sang thư mục khác
+xóa thư mục cần click chuột vào thư mục cần xóa chọn delete và lấy lại thư mục đã xóa chọn vào rycycle bin và tìm thư mục đã xóa bấm chuột phải và chọn restore

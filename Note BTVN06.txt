@@ -1,0 +1,5 @@
+Để mở Task Manager có 2 cách:
+Windown -> Task Manager
+Ctrl + Shift + Esc
+
+cách để kết thúc 1 tiến trình: mở Task Manager rồi click chuột phải vào chương trình đang chạy chọn End Task
